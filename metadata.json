@@ -1,0 +1,5 @@
+{
+  "name": "FTTH Deployment Dashboard",
+  "description": "Analysis dashboard for Fiber To The Home network deployment monitoring.",
+  "requestFramePermissions": []
+}
